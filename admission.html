@@ -75,27 +75,34 @@
       <p class="adm-slogan">여러분의 디자인에 <mark>공공의 가치</mark>를 더하세요,<br>여기 홍익에서.</p>
       <p class="lead">도시와 일상의 문제를 디자인으로 풀고 싶은 분을 기다립니다. 디자인 전공자가 아니어도 괜찮습니다. 필요한 것은 공공에 대한 질문입니다.</p></div>
     </div>
-    <!-- 2027학년도 전기 모집 공고 (홍익대 대학원입학 공지, 2026.09.18 게시). 다음 모집 공고가 뜨면 링크·일정 교체 -->
+    <!-- 2027학년도 전기 수시모집 공고 (홍익대 대학원입학 공지, 2026.12.22 게시). 다음 모집 공고가 뜨면 링크·일정 교체 -->
     <div class="adm-notice rv" id="notice2027">
       <div class="an-head">
-        <span class="an-badge">모집 중</span>
-        <p class="an-kicker">홍익대학교 대학원 입학 공지 · 2026.09.18</p>
-        <h3>2027학년도 전기 대학원 신입생 모집</h3>
+        <span class="an-badge" id="admBadge">수시모집</span>
+        <p class="an-kicker">홍익대학교 대학원 입학 공지 · 2026.12.22</p>
+        <h3>2027학년도 전기 대학원 신입생 수시모집</h3>
         <p class="an-sub">공공디자인 석사(산업미술대학원)·박사(일반대학원) 과정 모두 이번 모집에 포함됩니다.</p>
       </div>
       <ol class="an-dates">
-        <li><b>원서접수</b><span>9.30(수) 09:00 – 10.14(수) 24:00</span></li>
-        <li><b>서류제출</b><span>10.15(목) 16:00까지</span></li>
-        <li><b>전형 (서울캠퍼스)</b><span>11.14(토) – 11.15(일)</span></li>
-        <li><b>합격자 발표</b><span>12.7(월) 18시 예정</span></li>
+        <li><b>원서접수</b><span>12.31(목) 09:00 – 1.6(수) 24:00</span></li>
+        <li><b>서류제출</b><span>1.7(목) 16:00까지</span></li>
+        <li><b>구술면접 (서울캠퍼스)</b><span>1.19(화)</span></li>
+        <li><b>합격자 발표</b><span>2.1(월) 18시 예정</span></li>
       </ol>
       <div class="an-btns">
-        <a class="btn an-primary" href="https://www.hongik.ac.kr/kr/admission/notice-military.do?mode=view&amp;articleNo=157298" target="_blank" rel="noopener">모집 공고 보기 ↗</a>
-        <a class="btn an-line" href="https://www.hongik.ac.kr/kr/admission/notice-military.do?mode=download&amp;articleNo=157298&amp;attachNo=91780" rel="noopener">모집요강 내려받기 (ZIP)</a>
+        <a class="btn an-primary" href="https://www.hongik.ac.kr/kr/admission/notice-military.do?mode=view&amp;articleNo=161843" target="_blank" rel="noopener">모집 공고 보기 ↗</a>
+        <a class="btn an-line" href="https://www.hongik.ac.kr/kr/admission/notice-military.do?mode=download&amp;articleNo=161843&amp;attachNo=94882" rel="noopener">모집요강 내려받기 (ZIP)</a>
+        <a class="btn an-line" href="apply-2027.html">수시모집 한눈에 보기 ›</a>
         <button type="button" class="btn an-line" data-open-ad>지원자를 위한 전공소개 ▶</button>
       </div>
-      <p class="an-note">일정은 공고 기준이며, 세부 전형과 지원 자격은 반드시 모집요강에서 확인해 주세요.</p>
+      <p class="an-note">등기우편과 택배 서류는 1.6(수) 소인분까지 접수합니다. 일정은 공고 기준이며, 세부 전형과 지원 자격은 반드시 모집요강에서 확인해 주세요.</p>
     </div>
+    <script>
+    { // 한국시간 접수 기간에 맞춘 표시
+      const n=Date.now(),a=Date.parse('2026-12-31T09:00:00+09:00'),b=Date.parse('2027-01-07T00:00:00+09:00');
+      document.getElementById('admBadge').textContent=n<a?'접수 예정':n<b?'모집 중':'원서접수 마감';
+    }
+    </script>
     <!-- 모집 일정·전형 세부는 매 학기 모집요강 확정 후 아래 내용을 갱신하세요. -->
     <div class="adm-top">
       <div class="adm-card ma rv"><span class="deg">MASTER'S PROGRAM</span><h3>석사과정</h3><p class="dept">산업미술대학원 공공디자인전공</p>
@@ -124,7 +131,7 @@
             <dt>이메일</dt><dd><a href="mailto:hipdcenter@hongik.ac.kr">hipdcenter@hongik.ac.kr</a></dd>
             <dt>위치</dt><dd>홍문관(R동) 13층 R1310 공공디자인연구센터</dd>
           </dl>
-          <div class="btns"><a class="btn btn-dark" href="https://www.hongik.ac.kr/kr/admission/notice-military.do?mode=view&amp;articleNo=157298" target="_blank" rel="noopener">2027학년도 모집 공고 ↗</a></div>
+          <div class="btns"><a class="btn btn-dark" href="https://www.hongik.ac.kr/kr/admission/notice-military.do?mode=view&amp;articleNo=161843" target="_blank" rel="noopener">2027학년도 모집 공고 ↗</a></div>
         </div>
       </div>
       <div class="faq rv">
